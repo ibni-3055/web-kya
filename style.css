@@ -1145,6 +1145,8 @@ section {
 .polaroid-img {
   aspect-ratio: 4 / 3;
   border-radius: 10px;
+  overflow: hidden;
+  position: relative;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -1154,6 +1156,19 @@ section {
   font-size: 0.82rem;
   font-weight: 600;
   margin-bottom: 12px;
+}
+
+.polaroid-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  display: block;
+  transition: transform 0.35s ease;
+}
+
+.polaroid:hover .polaroid-img img {
+  transform: scale(1.04);
 }
 
 .p-bg-1 {
