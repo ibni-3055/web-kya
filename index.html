@@ -1,0 +1,427 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Azkiya Nurul Hanifah — Personal Space</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Floating Decorative Blobs & Sparkles -->
+    <div class="bg-decor" aria-hidden="true">
+      <span class="sparkle s1">✦</span>
+      <span class="sparkle s2">✿</span>
+      <span class="sparkle s3">✦</span>
+      <span class="sparkle s4">❀</span>
+      <span class="sparkle s5">✧</span>
+      <span class="sparkle s6">✿</span>
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="orb orb-3"></div>
+    </div>
+
+    <!-- Floating Glass Navbar -->
+    <div class="nav-wrap">
+      <nav>
+        <a href="#top" class="nav-brand"><span></span>Azkiya</a>
+        <div class="nav-links" id="navLinks">
+          <a href="#about">About</a>
+          <a href="#favorites">Favorites</a>
+          <a href="#playlist">Vibe</a>
+          <a href="#gallery">Moments</a>
+        </div>
+      </nav>
+    </div>
+
+    <main id="top">
+      <!-- Hero Section with Interactive Lanyard -->
+      <section class="hero">
+        <div class="hero-copy">
+          <div class="pill-badge">
+            <span class="badge-dot"></span>
+            Soft Sage &amp; Blush Space
+          </div>
+          <h1 class="hero-title">Azkiya <em>Nurul</em><br />Hanifah</h1>
+          <p class="hero-sub">
+            Sebuah ruang kecil yang hangat, manis, dan minimalis — tempat
+            menyimpan hal-hal favorit, momen seru, dan kartu ID interaktif yang
+            bisa ditarik serta dibalik.
+          </p>
+
+          <!-- Quick Mini Stats -->
+          <div class="mini-stats">
+            <div class="stat-pill">
+              <strong>Matcha</strong>
+              <span>Fav Drink</span>
+            </div>
+            <div class="stat-pill pink">
+              <strong>Sage + Pink</strong>
+              <span>Signature Vibe</span>
+            </div>
+            <div class="stat-pill">
+              <strong>24/7</strong>
+              <span>Cute Energy</span>
+            </div>
+          </div>
+
+          <div class="hero-actions">
+            <button class="btn btn-primary" id="flipBtn">
+              Balik Kartu ID ↻
+            </button>
+            <a href="#about" class="btn btn-pink">Kenal Lebih Dekat</a>
+          </div>
+          <div class="hint-box">
+            Tips: <strong>Tarik &amp; ayunkan</strong> kartu di samping, atau
+            <strong>klik</strong> untuk melihat QR Instagram.
+          </div>
+        </div>
+
+        <!-- Interactive Lanyard Area -->
+        <div class="lanyard-stage" id="lanyardStage">
+          <!-- Floating Cute Stickers Around Card -->
+          <div class="sticker sticker-1">🌿 matcha lover</div>
+          <div class="sticker sticker-2">🎀 sweet &amp; chill</div>
+
+          <div class="anchor-hook"></div>
+          <svg class="lanyard-svg" id="lanyardSvg">
+            <defs>
+              <linearGradient id="strapGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#4A7245" />
+                <stop offset="50%" stop-color="#8AB383" />
+                <stop offset="100%" stop-color="#E887AB" />
+              </linearGradient>
+            </defs>
+            <path
+              id="strapShadow"
+              fill="none"
+              stroke="rgba(37,59,35,0.12)"
+              stroke-width="18"
+              stroke-linecap="round"
+            />
+            <path
+              id="strapMain"
+              fill="none"
+              stroke="url(#strapGrad)"
+              stroke-width="14"
+              stroke-linecap="round"
+            />
+            <path
+              id="strapStitch"
+              fill="none"
+              stroke="rgba(255,255,255,0.6)"
+              stroke-width="1.5"
+              stroke-dasharray="5 6"
+              stroke-linecap="round"
+            />
+          </svg>
+
+          <div class="id-card-rig" id="cardRig">
+            <div class="card-clip"></div>
+            <div class="card-3d-wrap">
+              <div class="card-flipper" id="cardFlipper">
+                <!-- FRONT: Photo + Name -->
+                <div class="card-face card-front">
+                  <div class="card-slot"></div>
+                  <div class="card-top-tag">Official Little Pass</div>
+                  <div class="photo-frame">
+                    <!-- Ganti bagian photo-placeholder di bawah dengan: <img src="foto-kita.jpg" alt="Foto Azkiya" /> -->
+                    <div class="photo-placeholder">
+                      <svg
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="1.5"
+                      >
+                        <path
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          d="M2.25 15.75l5.159-5.159a2.25 2.25 0 013.182 0l5.159 5.159m-1.5-1.5l1.409-1.409a2.25 2.25 0 013.182 0l2.909 2.909m-18 3.75h16.5a1.5 1.5 0 001.5-1.5V6a1.5 1.5 0 00-1.5-1.5H3.75A1.5 1.5 0 002.25 6v12a1.5 1.5 0 001.5 1.5z"
+                        />
+                      </svg>
+                      <span>Ganti Foto di Sini</span>
+                    </div>
+                  </div>
+                  <div class="card-name">Azkiya Nurul Hanifah</div>
+                  <div class="card-role">Green &amp; Pink Energy</div>
+                  <div class="card-footer-strip">
+                    <span>ID • 01-ANH</span>
+                    <span class="flip-chip">Klik untuk QR ↻</span>
+                  </div>
+                </div>
+
+                <!-- BACK: QR Instagram -->
+                <div class="card-face card-back">
+                  <div class="card-slot"></div>
+                  <div class="ig-badge">Instagram Connect</div>
+                  <div class="qr-box">
+                    <!-- Ganti username pada URL QR di bawah sesuai IG Azkiya -->
+                    <img
+                      src="https://api.qrserver.com/v1/create-qr-code/?size=220x220&color=253B23&bgcolor=FFFFFF&data=https://instagram.com/azkiyanurulhanifah"
+                      alt="QR Code Instagram Azkiya"
+                    />
+                  </div>
+                  <div class="ig-handle">@azkiya</div>
+                  <div class="ig-sub">Scan buat mampir ke Instagram</div>
+                  <a
+                    class="ig-link-btn"
+                    href="https://instagram.com/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    onclick="event.stopPropagation()"
+                  >
+                    Buka Instagram ↗
+                  </a>
+                  <div class="card-footer-strip">
+                    <span>Tap kartu lagi</span>
+                    <span>Balik ↻</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Cute Running Marquee Strip -->
+      <div class="marquee-wrap" aria-hidden="true">
+        <div class="marquee-track">
+          <span>Soft Sage &amp; Blush</span>
+          <span>✦</span>
+          <span>Azkiya Nurul Hanifah</span>
+          <span>✿</span>
+          <span>Matcha &amp; Sweet Treats</span>
+          <span>✦</span>
+          <span>Little Happy Moments</span>
+          <span>❀</span>
+          <span>Cozy &amp; Minimalist</span>
+          <span>✦</span>
+          <span>Soft Sage &amp; Blush</span>
+          <span>✦</span>
+          <span>Azkiya Nurul Hanifah</span>
+          <span>✿</span>
+          <span>Matcha &amp; Sweet Treats</span>
+          <span>✦</span>
+          <span>Little Happy Moments</span>
+          <span>❀</span>
+          <span>Cozy &amp; Minimalist</span>
+          <span>✦</span>
+        </div>
+      </div>
+
+      <!-- About & Mood Section -->
+      <section id="about" class="reveal">
+        <div class="section-head">
+          <span class="section-label">About This Space</span>
+          <h2 class="section-title">A Little About Azkiya</h2>
+        </div>
+
+        <div class="bento-grid">
+          <div class="bento-card sage-tint span-7">
+            <div class="card-kicker">Short Intro</div>
+            <h3>Calm, Sweet &amp; Effortlessly Cool</h3>
+            <p>
+              Website ini dibuat khusus dengan perpaduan warna
+              <strong>hijau sage</strong> yang menenangkan dan
+              <strong>pink pastel</strong> yang manis. Desainnya dijaga tetap
+              bersih, nggak terlalu ramai, tapi punya banyak detail lucu &amp;
+              interaktif yang bikin betah buat dibuka kapan aja.
+            </p>
+            <div class="fav-tags">
+              <span class="tag">🍵 Matcha &amp; Green Tea</span>
+              <span class="tag pink">🎀 Soft Pink Aesthetic</span>
+              <span class="tag">🎧 Cozy Playlist</span>
+              <span class="tag pink">🍰 Sweet Treats</span>
+              <span class="tag">📸 Photo Dump</span>
+            </div>
+          </div>
+
+          <div class="bento-card pink-tint span-5">
+            <div class="card-kicker">Daily Vibe</div>
+            <h3>How's Today?</h3>
+            <p>Pilih mood hari ini buat dapet pesan singkat:</p>
+            <div class="mood-pills">
+              <button
+                class="mood-btn active"
+                data-msg="Semoga harimu ringan, penuh tawa kecil, dan semua urusan berjalan lancar yaa."
+              >
+                Happy ✨
+              </button>
+              <button
+                class="mood-btn"
+                data-msg="Istirahat sebentar nggak apa-apa. Tarik napas pelan, kamu sudah hebat sampai sini."
+              >
+                Calm 🌿
+              </button>
+              <button
+                class="mood-btn"
+                data-msg="Jangan lupa minum air putih dan makan makanan favoritmu hari ini."
+              >
+                Tired 💗
+              </button>
+            </div>
+            <div class="mood-note" id="moodNote">
+              Semoga harimu ringan, penuh tawa kecil, dan semua urusan berjalan
+              lancar yaa.
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Favorites Section -->
+      <section id="favorites" class="reveal">
+        <div class="section-head">
+          <span class="section-label">Curated Things</span>
+          <h2 class="section-title">Little Things She Loves</h2>
+        </div>
+
+        <div class="bento-grid">
+          <div class="bento-card span-4">
+            <div class="card-icon">🌷</div>
+            <div class="card-kicker">Color Palette</div>
+            <h3>Sage &amp; Blush</h3>
+            <p>
+              Perpaduan warna hijau lembut yang adem dan sentuhan pink yang
+              feminin, manis, dan modern.
+            </p>
+            <div class="swatch-row">
+              <span
+                class="swatch"
+                style="background: #4a7245"
+                title="Forest Sage"
+              ></span>
+              <span
+                class="swatch"
+                style="background: #8ab383"
+                title="Soft Sage"
+              ></span>
+              <span
+                class="swatch"
+                style="background: #e6f0e4"
+                title="Mist Green"
+              ></span>
+              <span
+                class="swatch"
+                style="background: #fad4e2"
+                title="Soft Blush"
+              ></span>
+              <span
+                class="swatch"
+                style="background: #e887ab"
+                title="Rose Pink"
+              ></span>
+            </div>
+          </div>
+          <div class="bento-card span-4 pink-tint">
+            <div class="card-icon">🍵</div>
+            <div class="card-kicker">Cafe &amp; Drinks</div>
+            <h3>Matcha Date</h3>
+            <p>
+              Minuman matcha dingin, dessert manis, dan suasana kafe yang tenang
+              buat ngobrol atau santai.
+            </p>
+          </div>
+          <div class="bento-card span-4 sage-tint">
+            <div class="card-icon">📷</div>
+            <div class="card-kicker">Memories</div>
+            <h3>Photo Dump</h3>
+            <p>
+              Menyimpan foto-foto random, langit sore, dan momen sederhana yang
+              sayang kalau dilewatkan.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Cozy Playlist & Little Reminder Section -->
+      <section id="playlist" class="reveal">
+        <div class="section-head">
+          <span class="section-label">Sound &amp; Notes</span>
+          <h2 class="section-title">Vibe of the Day</h2>
+        </div>
+
+        <div class="bento-grid">
+          <div class="bento-card span-6 player-card">
+            <div class="card-kicker">Now Playing • Cozy Mode</div>
+            <div class="player-top">
+              <div class="vinyl" id="vinylDisc">
+                <div class="vinyl-center">✿</div>
+              </div>
+              <div class="track-info">
+                <h3 id="trackTitle">Soft Afternoon</h3>
+                <p id="trackArtist">Lo-fi &amp; Matcha Playlist</p>
+                <div class="player-controls">
+                  <button class="ctrl-btn" id="playToggleBtn" type="button">
+                    Play Vibe ▶
+                  </button>
+                </div>
+              </div>
+            </div>
+            <div class="progress-bar">
+              <div class="progress-fill" id="progressFill"></div>
+            </div>
+          </div>
+
+          <div class="bento-card pink-tint span-6 quote-card">
+            <div class="card-kicker">Little Reminder</div>
+            <p class="quote-text" id="quoteText">
+              “Tetap jadi diri sendiri yang hangat dan ceria. Hal-hal baik
+              sedang pelan-pelan datang menghampiri.”
+            </p>
+            <button
+              class="btn btn-primary btn-sm"
+              id="nextQuoteBtn"
+              type="button"
+            >
+              Pesan Lainnya ↻
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Polaroid Gallery -->
+      <section id="gallery" class="reveal">
+        <div class="section-head">
+          <span class="section-label">Mini Gallery</span>
+          <h2 class="section-title">Favorite Moments</h2>
+        </div>
+
+        <div class="polaroid-grid">
+          <div class="polaroid">
+            <div class="tape"></div>
+            <div class="polaroid-img p-bg-1">
+              <span>Slot Foto 01</span>
+            </div>
+            <div class="polaroid-caption">Sweet Afternoon</div>
+          </div>
+          <div class="polaroid">
+            <div class="tape pink"></div>
+            <div class="polaroid-img p-bg-2">
+              <span>Slot Foto 02</span>
+            </div>
+            <div class="polaroid-caption">Favorite Smile</div>
+          </div>
+          <div class="polaroid">
+            <div class="tape"></div>
+            <div class="polaroid-img p-bg-3">
+              <span>Slot Foto 03</span>
+            </div>
+            <div class="polaroid-caption">Little Adventures</div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      Dibuat khusus untuk <strong>Azkiya Nurul Hanifah</strong> • Soft Green
+      &amp; Pink Edition ✿
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
